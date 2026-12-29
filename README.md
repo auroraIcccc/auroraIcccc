@@ -1,16 +1,29 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="G.B.Chan" src="./assets/hero-dark.svg" width="100%" />
+</picture>
 
-<!--
-**auroraIcccc/auroraIcccc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br />
 
-Here are some ideas to get you started:
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/bento-light.svg" />
+  <img alt="Focus Areas" src="./assets/bento-dark.svg" width="100%" />
+</picture>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gbchan.xyz/api/v1/badge.svg?theme=dark&style=pill&label=Status" />
+    <source media="(prefers-color-scheme: light)" srcset="https://gbchan.xyz/api/v1/badge.svg?theme=light&style=pill&label=Status" />
+    <img alt="Live Status" src="https://gbchan.xyz/api/v1/badge.svg?theme=dark&style=pill&label=Status" />
+  </picture>
+</p>
+
+<br />
+
+<p align="center">
+  Contact — <a href="mailto:torch.gbchan@gmail.com">torch.gbchan@gmail.com</a>
+</p>
